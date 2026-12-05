@@ -104,7 +104,6 @@ print(f"Training Accuracy: {accuracy * 100:.2f}%")
 ## Output:
 <img width="495" height="217" alt="image" src="https://github.com/user-attachments/assets/ef7e01db-bf3a-4a36-b000-72c6edaea63e" />
 
-
 ```
 
 ## Result:
